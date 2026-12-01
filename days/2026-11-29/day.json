@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-29",
+  "timezone": "America/New_York",
+  "goal_kcal": 1500,
+  "entries": [
+    {
+      "catalog_id": "id-homemade-beef-personal-pan-pizza",
+      "catalog_path": "catalog/items/id-homemade-beef-personal-pan-pizza/",
+      "name": "Homemade personal pan pizza with ground beef",
+      "amount_eaten": "1 personal pan pizza",
+      "servings_eaten": 1,
+      "meal": "dinner",
+      "location": "other",
+      "location_note": "Parents' house",
+      "logged": {
+        "calories": 750,
+        "protein_g": 32,
+        "carbs_g": 75,
+        "fat_g": 35
+      },
+      "source": "estimate",
+      "notes": "Estimate, about 750 kcal. Homemade personal pan pizza with ground beef. Mitch: 'personal pan pizza homemade with beef'. Other meals were not reported and are not marked skipped. Dinner time not stated. Reported by Mitch; logged 2026-12-01.",
+      "time": "18:30",
+      "timestamp": "2026-11-29T18:30:00-05:00",
+      "logged_late": true
+    }
+  ],
+  "totals": {
+    "calories": 750,
+    "protein_g": 32,
+    "carbs_g": 75,
+    "fat_g": 35,
+    "remaining_kcal": 750,
+    "percent_goal_remaining": 50.0,
+    "percent_goal_used": 50.0
+  }
+}

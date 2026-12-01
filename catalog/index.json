@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-18",
-  "count": 184,
+  "updated": "2026-11-29",
+  "count": 185,
   "products": [
     {
       "catalog_id": "013562000043",
@@ -1180,6 +1180,15 @@
       "kcal_per_serving": 78,
       "photo": null,
       "path": "items/id-hard-boiled-egg-large/"
+    },
+    {
+      "catalog_id": "id-homemade-beef-personal-pan-pizza",
+      "name": "Homemade personal pan pizza with ground beef",
+      "brand": null,
+      "barcode": null,
+      "kcal_per_serving": 750,
+      "photo": null,
+      "path": "items/id-homemade-beef-personal-pan-pizza/"
     },
     {
       "catalog_id": "id-jennie-o-turkey-hot-dogs-40-less-fat-refrigerated",

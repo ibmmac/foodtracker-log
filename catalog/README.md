@@ -1,6 +1,6 @@
 # Food catalog
 
-**184 products** · machine index: [index.json](index.json)
+**185 products** · machine index: [index.json](index.json)
 
 | Product | Brand | Barcode | kcal/serving | Photo |
 |---------|-------|---------|--------------|-------|
@@ -135,6 +135,7 @@
 | [Grilled cheese flatbread](items/id-grilled-cheese-flatbread/) | — | — | 380 | — |
 | [Fish, chicken & Chinese vegetables (buffet plates)](items/id-happy-china-fish-chicken-veg/) | Happy China Buffet | — | 1800 | — |
 | [Hard-boiled egg (large)](items/id-hard-boiled-egg-large/) | — | — | 78 | — |
+| [Homemade personal pan pizza with ground beef](items/id-homemade-beef-personal-pan-pizza/) | — | — | 750 | — |
 | [JENNIE-O Turkey Hot Dogs, *40% Less Fat (8 Turkey Franks), Refrigerated, 16 oz Plastic Package](items/id-jennie-o-turkey-hot-dogs-40-less-fat-refrigerated/) | Jennie-O | — | 110 | — |
 | [Kellogg's Breakfast Cereal, Kids Cereal, Family Breakfast, Variety Pack, 8.56oz Tray (8 Boxes)](items/id-kellogg-s-breakfast-cereal-kids-cereal-family-brea/) | Kellogg's | — | 110 | — |
 | [Kraft Singles American cheese slice](items/id-kraft-singles-slice/) | Kraft | — | 60 | — |
