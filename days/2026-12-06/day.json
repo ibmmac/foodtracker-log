@@ -21,15 +21,53 @@
       "notes": "Breakfast skipped for fasting, 0 kcal. Start of the fast was not stated. Lunch and dinner were not reported and are not marked skipped. Reported by Mitch on 2026-12-06.",
       "time": "08:00",
       "timestamp": "2026-12-06T08:00:00-05:00"
+    },
+    {
+      "catalog_id": "id-dinner-roll-plain",
+      "catalog_path": "catalog/items/id-dinner-roll-plain/",
+      "name": "Dinner roll (plain)",
+      "amount_eaten": "2 rolls",
+      "servings_eaten": 2,
+      "meal": "lunch",
+      "location": "home",
+      "logged": {
+        "calories": 170,
+        "protein_g": 5,
+        "carbs_g": 28,
+        "fat_g": 4
+      },
+      "source": "estimate",
+      "notes": "Estimate, 2 plain dinner rolls at about 85 kcal each = 170 kcal (about 5 g protein, 28 g carbs, 4 g fat). No butter stated. Lunch at home about 13:30. Reported by Mitch on 2026-12-06.",
+      "time": "13:30",
+      "timestamp": "2026-12-06T13:30:00-05:00"
+    },
+    {
+      "catalog_id": "id-shepherds-pie",
+      "catalog_path": "catalog/items/id-shepherds-pie/",
+      "name": "Shepherd's pie",
+      "amount_eaten": "1 large slice (about 1.5 cups)",
+      "servings_eaten": 1,
+      "meal": "lunch",
+      "location": "home",
+      "logged": {
+        "calories": 450,
+        "protein_g": 25,
+        "carbs_g": 35,
+        "fat_g": 22
+      },
+      "source": "estimate",
+      "notes": "Estimate, 1 large slice (about 1.5 cups): 450 kcal, about 25 g protein, 35 g carbs, 22 g fat. Not a verified label. Lunch at home about 13:30. Dinner was not reported and is not marked skipped. Reported by Mitch on 2026-12-06.",
+      "time": "13:30",
+      "timestamp": "2026-12-06T13:30:00-05:00"
     }
   ],
   "totals": {
-    "calories": 0,
-    "protein_g": 0.0,
-    "carbs_g": 0.0,
-    "fat_g": 0.0,
-    "remaining_kcal": 1500,
-    "percent_goal_remaining": 100.0,
-    "percent_goal_used": 0.0
+    "calories": 620,
+    "protein_g": 30,
+    "carbs_g": 63,
+    "fat_g": 26,
+    "remaining_kcal": 880,
+    "percent_goal_remaining": 58.7,
+    "percent_goal_used": 41.3
   }
 }

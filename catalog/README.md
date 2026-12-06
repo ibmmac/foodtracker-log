@@ -1,6 +1,6 @@
 # Food catalog
 
-**186 products** · machine index: [index.json](index.json)
+**188 products** · machine index: [index.json](index.json)
 
 | Product | Brand | Barcode | kcal/serving | Photo |
 |---------|-------|---------|--------------|-------|
@@ -91,6 +91,7 @@
 | [Cottage cheese (1/2 cup side)](items/id-cottage-cheese-half-cup/) | — | — | 110 | — |
 | [Creamy coleslaw side](items/id-creamy-coleslaw-side/) | — | — | 110 | yes |
 | [Deli turkey slice](items/id-deli-turkey-slice/) | — | — | 30 | — |
+| [Dinner roll (plain)](items/id-dinner-roll-plain/) | — | — | 85 | — |
 | [Duck egg](items/id-duck-egg/) | — | — | 130 | — |
 | [Egg and cheese omelet](items/id-egg-cheese-omelet/) | — | — | 350 | — |
 | [Fasted breakfast](items/id-fasted-breakfast/) | — | — | 0 | — |
@@ -171,6 +172,7 @@
 | [Sardines in olive oil (can)](items/id-sardines-olive-oil-can/) | — | — | 190 | — |
 | [Sauerkraut](items/id-sauerkraut/) | — | — | 5 | — |
 | [Sauteed onions](items/id-sauteed-onions/) | — | — | 70 | — |
+| [Shepherd's pie](items/id-shepherds-pie/) | — | — | 450 | — |
 | [Skipped breakfast](items/id-skipped-breakfast/) | — | — | 0 | — |
 | [Skipped dinner](items/id-skipped-dinner/) | — | — | 0 | — |
 | [Skipped lunch](items/id-skipped-lunch/) | — | — | 0 | — |

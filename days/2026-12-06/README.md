@@ -4,12 +4,14 @@
 
 **Daily goal:** 1500 kcal
 
-**Daily total:** 0 kcal · Protein 0g · Carbs 0g · Fat 0g
+**Daily total:** 620 kcal · Protein 30g · Carbs 63g · Fat 26g
 
-**Left:** 1500 kcal (**100.0%** of goal remaining) · 0.0% used
+**Left:** 880 kcal (**58.7%** of goal remaining) · 41.3% used
 
 ## Foods logged
 
 | Food | Amount | Location | Meal | kcal | P | C | F |
 |------|--------|----------|------|------|---|---|---|
 | [Skipped breakfast](../../catalog/items/id-skipped-breakfast/) | skipped meal | nowhere | breakfast | 0 | 0 | 0 | 0 |
+| [Dinner roll (plain)](../../catalog/items/id-dinner-roll-plain/) | 2 rolls | home | lunch | 170 | 5 | 28 | 4 |
+| [Shepherd's pie](../../catalog/items/id-shepherds-pie/) | 1 large slice (about 1.5 cups) | home | lunch | 450 | 25 | 35 | 22 |

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05",
-  "count": 186,
+  "updated": "2026-12-06",
+  "count": 188,
   "products": [
     {
       "catalog_id": "013562000043",
@@ -786,6 +786,15 @@
       "path": "items/id-deli-turkey-slice/"
     },
     {
+      "catalog_id": "id-dinner-roll-plain",
+      "name": "Dinner roll (plain)",
+      "brand": null,
+      "barcode": null,
+      "kcal_per_serving": 85,
+      "photo": null,
+      "path": "items/id-dinner-roll-plain/"
+    },
+    {
       "catalog_id": "id-duck-egg",
       "name": "Duck egg",
       "brand": null,
@@ -1504,6 +1513,15 @@
       "kcal_per_serving": 70,
       "photo": null,
       "path": "items/id-sauteed-onions/"
+    },
+    {
+      "catalog_id": "id-shepherds-pie",
+      "name": "Shepherd's pie",
+      "brand": null,
+      "barcode": null,
+      "kcal_per_serving": 450,
+      "photo": null,
+      "path": "items/id-shepherds-pie/"
     },
     {
       "catalog_id": "id-skipped-breakfast",
