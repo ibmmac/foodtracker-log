@@ -18,7 +18,7 @@
         "fat_g": 0
       },
       "source": "user",
-      "notes": "Breakfast skipped for fasting, 0 kcal. Start of the fast was not stated. Lunch and dinner were not reported and are not marked skipped. Reported by Mitch on 2026-12-06.",
+      "notes": "Breakfast skipped for fasting, 0 kcal. Start of the fast was not stated. Reported by Mitch on 2026-12-06.",
       "time": "08:00",
       "timestamp": "2026-12-06T08:00:00-05:00"
     },
@@ -56,18 +56,56 @@
         "fat_g": 22
       },
       "source": "estimate",
-      "notes": "Estimate, 1 large slice (about 1.5 cups): 450 kcal, about 25 g protein, 35 g carbs, 22 g fat. Not a verified label. Lunch at home about 13:30. Dinner was not reported and is not marked skipped. Reported by Mitch on 2026-12-06.",
+      "notes": "Estimate, 1 large slice (about 1.5 cups): 450 kcal, about 25 g protein, 35 g carbs, 22 g fat. Not a verified label. Lunch at home about 13:30. Reported by Mitch on 2026-12-06.",
       "time": "13:30",
       "timestamp": "2026-12-06T13:30:00-05:00"
+    },
+    {
+      "catalog_id": "id-sardines-olive-oil-can",
+      "catalog_path": "catalog/items/id-sardines-olive-oil-can/",
+      "name": "Sardines in olive oil (can)",
+      "amount_eaten": "1 can (~3.75 oz)",
+      "servings_eaten": 1,
+      "meal": "dinner",
+      "location": "home",
+      "logged": {
+        "calories": 190,
+        "protein_g": 22,
+        "carbs_g": 0,
+        "fat_g": 11
+      },
+      "source": "estimate",
+      "notes": "1 whole can, about 3.75 oz. Reused the catalog generic estimate of ~190 kcal per can (22 g protein, 0 g carbs, 11 g fat); brand was not stated. King Oscar's published drained-can label is 230 kcal and was not used. Dinner at home about 18:30. Reported by Mitch on 2026-12-06.",
+      "time": "18:30",
+      "timestamp": "2026-12-06T18:30:00-05:00"
+    },
+    {
+      "catalog_id": "id-chocolate-chip-cookie-medium",
+      "catalog_path": "catalog/items/id-chocolate-chip-cookie-medium/",
+      "name": "Chocolate chip cookie (medium)",
+      "amount_eaten": "2 medium cookies",
+      "servings_eaten": 2,
+      "meal": "dinner",
+      "location": "home",
+      "logged": {
+        "calories": 98,
+        "protein_g": 1,
+        "carbs_g": 13,
+        "fat_g": 5
+      },
+      "source": "usda_estimate",
+      "notes": "2 medium cookies at about 49 kcal each (USDA commercially prepared regular higher-fat chocolate chip cookie, medium 2-1/4 in / ~10 g). Not the mini-cookie item (also ~50 kcal) and not a large bakery cookie (~197 kcal). Dinner at home about 18:30. Reported by Mitch on 2026-12-06.",
+      "time": "18:30",
+      "timestamp": "2026-12-06T18:30:00-05:00"
     }
   ],
   "totals": {
-    "calories": 620,
-    "protein_g": 30,
-    "carbs_g": 63,
-    "fat_g": 26,
-    "remaining_kcal": 880,
-    "percent_goal_remaining": 58.7,
-    "percent_goal_used": 41.3
+    "calories": 908,
+    "protein_g": 53,
+    "carbs_g": 76,
+    "fat_g": 42,
+    "remaining_kcal": 592,
+    "percent_goal_remaining": 39.5,
+    "percent_goal_used": 60.5
   }
 }

@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-06",
-  "count": 188,
+  "count": 189,
   "products": [
     {
       "catalog_id": "013562000043",
@@ -739,6 +739,15 @@
       "kcal_per_serving": 120,
       "photo": null,
       "path": "items/id-chobani-nonfat-greek-key-lime/"
+    },
+    {
+      "catalog_id": "id-chocolate-chip-cookie-medium",
+      "name": "Chocolate chip cookie (medium)",
+      "brand": null,
+      "barcode": null,
+      "kcal_per_serving": 49,
+      "photo": null,
+      "path": "items/id-chocolate-chip-cookie-medium/"
     },
     {
       "catalog_id": "id-coffee-with-cream",

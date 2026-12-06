@@ -1,6 +1,6 @@
 # Food catalog
 
-**188 products** · machine index: [index.json](index.json)
+**189 products** · machine index: [index.json](index.json)
 
 | Product | Brand | Barcode | kcal/serving | Photo |
 |---------|-------|---------|--------------|-------|
@@ -86,6 +86,7 @@
 | [Chili with cheese (half bowl)](items/id-chili-with-cheese-half-bowl/) | — | — | 250 | — |
 | [Chobani Low-Fat Vanilla Greek Yogurt Mixed Berry On The Bottom, Hero Batch 5.3oz 4PK](items/id-chobani-low-fat-vanilla-greek-yogurt-mixed-berry-o/) | Chobani | — | 140 | — |
 | [Chobani Non-Fat Greek Yogurt Key Lime, 4-Pack Cups](items/id-chobani-nonfat-greek-key-lime/) | Chobani | — | 120 | — |
+| [Chocolate chip cookie (medium)](items/id-chocolate-chip-cookie-medium/) | — | — | 49 | — |
 | [Coffee with cream (no sugar)](items/id-coffee-with-cream/) | — | — | 42 | — |
 | [Coffee with milk (no sugar)](items/id-coffee-with-milk/) | — | — | 45 | — |
 | [Cottage cheese (1/2 cup side)](items/id-cottage-cheese-half-cup/) | — | — | 110 | — |
