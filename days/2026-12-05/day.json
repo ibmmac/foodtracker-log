@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-05",
+  "timezone": "America/New_York",
+  "goal_kcal": 1500,
+  "entries": [
+    {
+      "catalog_id": "id-lean-steak",
+      "catalog_path": "catalog/items/id-lean-steak/",
+      "name": "Lean steak (sirloin, cooked)",
+      "amount_eaten": "about 8 oz cooked",
+      "servings_eaten": 2,
+      "meal": "dinner",
+      "location": "other",
+      "location_note": "Parents' house",
+      "logged": {
+        "calories": 450,
+        "protein_g": 60,
+        "carbs_g": 0,
+        "fat_g": 22
+      },
+      "source": "estimate",
+      "notes": "Estimate for about 8 oz cooked sirloin: 450 kcal, 60 g protein, 0 g carbs, 22 g fat. Catalog item is ~4 oz at 210 kcal (8 oz at that rate would be 420 kcal, 64 g protein, 16 g fat); this meal uses the stated 8 oz estimate and does not change the catalog. Mitch: 'steak and vegetables'. Other meals were not reported and are not marked skipped. Dinner about 18:30. Reported by Mitch on 2026-12-05.",
+      "time": "18:30",
+      "timestamp": "2026-12-05T18:30:00-05:00"
+    },
+    {
+      "catalog_id": "id-mixed-vegetables-butter",
+      "catalog_path": "catalog/items/id-mixed-vegetables-butter/",
+      "name": "Mixed vegetables with a little butter",
+      "amount_eaten": "about 1.5 cups",
+      "servings_eaten": 1,
+      "meal": "dinner",
+      "location": "other",
+      "location_note": "Parents' house",
+      "logged": {
+        "calories": 150,
+        "protein_g": 4,
+        "carbs_g": 18,
+        "fat_g": 7
+      },
+      "source": "estimate",
+      "notes": "Estimate, about 1.5 cups mixed vegetables with a little butter: 150 kcal, 4 g protein, 18 g carbs, 7 g fat. Not a verified label. Dinner about 18:30 at Parents' house. Reported by Mitch on 2026-12-05.",
+      "time": "18:30",
+      "timestamp": "2026-12-05T18:30:00-05:00"
+    }
+  ],
+  "totals": {
+    "calories": 600,
+    "protein_g": 64,
+    "carbs_g": 18,
+    "fat_g": 29,
+    "remaining_kcal": 900,
+    "percent_goal_remaining": 60.0,
+    "percent_goal_used": 40.0
+  }
+}

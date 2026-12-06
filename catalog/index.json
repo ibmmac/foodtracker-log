@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-18",
-  "count": 180,
+  "updated": "2026-12-05",
+  "count": 186,
   "products": [
     {
       "catalog_id": "013562000043",
@@ -100,6 +100,15 @@
       "kcal_per_serving": 70,
       "photo": "product.jpg",
       "path": "items/038900772208/"
+    },
+    {
+      "catalog_id": "040000422068",
+      "name": "Milky Way Milk Chocolate Single Candy Bar, 1.84 oz",
+      "brand": "Milky Way / Mars",
+      "barcode": "040000422068",
+      "kcal_per_serving": 240,
+      "photo": "product.jpg",
+      "path": "items/040000422068/"
     },
     {
       "catalog_id": "041196010886",
@@ -1173,6 +1182,15 @@
       "path": "items/id-hard-boiled-egg-large/"
     },
     {
+      "catalog_id": "id-homemade-beef-personal-pan-pizza",
+      "name": "Homemade personal pan pizza with ground beef",
+      "brand": null,
+      "barcode": null,
+      "kcal_per_serving": 750,
+      "photo": null,
+      "path": "items/id-homemade-beef-personal-pan-pizza/"
+    },
+    {
       "catalog_id": "id-jennie-o-turkey-hot-dogs-40-less-fat-refrigerated",
       "name": "JENNIE-O Turkey Hot Dogs, *40% Less Fat (8 Turkey Franks), Refrigerated, 16 oz Plastic Package",
       "brand": "Jennie-O",
@@ -1198,6 +1216,15 @@
       "kcal_per_serving": 60,
       "photo": null,
       "path": "items/id-kraft-singles-slice/"
+    },
+    {
+      "catalog_id": "id-large-garden-salad",
+      "name": "Large garden salad (no dressing)",
+      "brand": null,
+      "barcode": null,
+      "kcal_per_serving": 50,
+      "photo": null,
+      "path": "items/id-large-garden-salad/"
     },
     {
       "catalog_id": "id-lean-steak",
@@ -1281,6 +1308,15 @@
       "path": "items/id-mini-mango-fruit-bar/"
     },
     {
+      "catalog_id": "id-mixed-vegetables-butter",
+      "name": "Mixed vegetables with a little butter",
+      "brand": null,
+      "barcode": null,
+      "kcal_per_serving": 150,
+      "photo": null,
+      "path": "items/id-mixed-vegetables-butter/"
+    },
+    {
       "catalog_id": "id-movie-drink-large",
       "name": "Movie theater drink (large)",
       "brand": null,
@@ -1297,6 +1333,15 @@
       "kcal_per_serving": 1000,
       "photo": null,
       "path": "items/id-movie-popcorn-large/"
+    },
+    {
+      "catalog_id": "id-nestle-crunch-fun-size",
+      "name": "Nestlé Crunch Fun Size",
+      "brand": "Nestlé",
+      "barcode": null,
+      "kcal_per_serving": 130,
+      "photo": "product.jpg",
+      "path": "items/id-nestle-crunch-fun-size/"
     },
     {
       "catalog_id": "id-onion-raw",
@@ -1369,6 +1414,15 @@
       "kcal_per_serving": 350,
       "photo": "product.jpg",
       "path": "items/id-pizza-slice-supreme/"
+    },
+    {
+      "catalog_id": "id-ranch-dressing",
+      "name": "Ranch dressing",
+      "brand": null,
+      "barcode": null,
+      "kcal_per_serving": 125,
+      "photo": null,
+      "path": "items/id-ranch-dressing/"
     },
     {
       "catalog_id": "id-reeses-peanut-butter-cup",
