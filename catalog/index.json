@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29",
-  "count": 185,
+  "updated": "2026-12-05",
+  "count": 186,
   "products": [
     {
       "catalog_id": "013562000043",
@@ -1306,6 +1306,15 @@
       "kcal_per_serving": 50,
       "photo": null,
       "path": "items/id-mini-mango-fruit-bar/"
+    },
+    {
+      "catalog_id": "id-mixed-vegetables-butter",
+      "name": "Mixed vegetables with a little butter",
+      "brand": null,
+      "barcode": null,
+      "kcal_per_serving": 150,
+      "photo": null,
+      "path": "items/id-mixed-vegetables-butter/"
     },
     {
       "catalog_id": "id-movie-drink-large",

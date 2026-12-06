@@ -1,6 +1,6 @@
 # Food catalog
 
-**185 products** · machine index: [index.json](index.json)
+**186 products** · machine index: [index.json](index.json)
 
 | Product | Brand | Barcode | kcal/serving | Photo |
 |---------|-------|---------|--------------|-------|
@@ -149,6 +149,7 @@
 | [Mini cannoli](items/id-mini-cannoli/) | — | — | 100 | — |
 | [Mini chocolate chip cookies](items/id-mini-choc-chip-cookies/) | — | — | 50 | — |
 | [Mini mango all-fruit bar](items/id-mini-mango-fruit-bar/) | — | — | 50 | — |
+| [Mixed vegetables with a little butter](items/id-mixed-vegetables-butter/) | — | — | 150 | — |
 | [Movie theater drink (large)](items/id-movie-drink-large/) | — | — | 350 | — |
 | [Movie theater popcorn (large)](items/id-movie-popcorn-large/) | — | — | 1000 | — |
 | [Nestlé Crunch Fun Size](items/id-nestle-crunch-fun-size/) | Nestlé | — | 130 | yes |
