@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05",
-  "count": 186,
+  "updated": "2026-12-06",
+  "count": 189,
   "products": [
     {
       "catalog_id": "013562000043",
@@ -741,6 +741,15 @@
       "path": "items/id-chobani-nonfat-greek-key-lime/"
     },
     {
+      "catalog_id": "id-chocolate-chip-cookie-medium",
+      "name": "Chocolate chip cookie (medium)",
+      "brand": null,
+      "barcode": null,
+      "kcal_per_serving": 49,
+      "photo": null,
+      "path": "items/id-chocolate-chip-cookie-medium/"
+    },
+    {
       "catalog_id": "id-coffee-with-cream",
       "name": "Coffee with cream (no sugar)",
       "brand": null,
@@ -784,6 +793,15 @@
       "kcal_per_serving": 30,
       "photo": null,
       "path": "items/id-deli-turkey-slice/"
+    },
+    {
+      "catalog_id": "id-dinner-roll-plain",
+      "name": "Dinner roll (plain)",
+      "brand": null,
+      "barcode": null,
+      "kcal_per_serving": 85,
+      "photo": null,
+      "path": "items/id-dinner-roll-plain/"
     },
     {
       "catalog_id": "id-duck-egg",
@@ -1504,6 +1522,15 @@
       "kcal_per_serving": 70,
       "photo": null,
       "path": "items/id-sauteed-onions/"
+    },
+    {
+      "catalog_id": "id-shepherds-pie",
+      "name": "Shepherd's pie",
+      "brand": null,
+      "barcode": null,
+      "kcal_per_serving": 450,
+      "photo": null,
+      "path": "items/id-shepherds-pie/"
     },
     {
       "catalog_id": "id-skipped-breakfast",
