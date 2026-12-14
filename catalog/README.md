@@ -1,6 +1,6 @@
 # Food catalog
 
-**189 products** · machine index: [index.json](index.json)
+**190 products** · machine index: [index.json](index.json)
 
 | Product | Brand | Barcode | kcal/serving | Photo |
 |---------|-------|---------|--------------|-------|
@@ -187,6 +187,7 @@
 | [Twix Caramel King Size (Share Size) 3.02 oz](items/id-twix-king-size/) | Twix / Mars | — | 440 | — |
 | [Tyson Fully Cooked Chicken Nuggets](items/id-tyson-chicken-nuggets/) | Tyson | — | 270 | — |
 | [Vanilla chip ice cream (small bowl)](items/id-vanilla-chip-ice-cream-small-bowl/) | — | — | 300 | — |
+| [Walking taco](items/id-walking-taco/) | — | — | 495 | — |
 | [Water](items/id-water/) | — | — | 0 | — |
 | [Wellsley Farms cheese (type unknown)](items/id-wellsley-farms-cheese/) | Wellsley Farms / BJ's Wholesale Club | — | 110 | — |
 | [Wendy's Chili, Large (no crackers)](items/id-wendys-chili-large/) | Wendy's | — | 320 | — |

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06",
-  "count": 189,
+  "updated": "2026-12-14",
+  "count": 190,
   "products": [
     {
       "catalog_id": "013562000043",
@@ -1648,6 +1648,15 @@
       "kcal_per_serving": 300,
       "photo": null,
       "path": "items/id-vanilla-chip-ice-cream-small-bowl/"
+    },
+    {
+      "catalog_id": "id-walking-taco",
+      "name": "Walking taco",
+      "brand": null,
+      "barcode": null,
+      "kcal_per_serving": 495,
+      "photo": null,
+      "path": "items/id-walking-taco/"
     },
     {
       "catalog_id": "id-water",
