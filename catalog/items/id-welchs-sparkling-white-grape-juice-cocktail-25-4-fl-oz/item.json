@@ -1,0 +1,23 @@
+{
+  "catalog_id": "id-welchs-sparkling-white-grape-juice-cocktail-25-4-fl-oz",
+  "id": "welchs-sparkling-white-grape-juice-cocktail-25-4-fl-oz",
+  "name": "Welch's Non-Alcoholic Sparkling Juice Cocktail, White Grape, 25.4 fl oz Bottle",
+  "brand": "Welch's",
+  "walmart_item_id": "10292408",
+  "walmart_url": "https://www.walmart.com/ip/Welch-s-Non-Alcoholic-Sparkling-Juice-Cocktail-White-Grape-25-4-fl-oz-Bottle/10292408",
+  "product_url": "https://www.walmart.com/ip/Welch-s-Non-Alcoholic-Sparkling-Juice-Cocktail-White-Grape-25-4-fl-oz-Bottle/10292408",
+  "purchase_refs": [
+    {
+      "orderId": "2000159-23432250",
+      "date": "2026-12-13",
+      "walmartItemId": "10292408",
+      "qty": 1
+    }
+  ],
+  "barcode": null,
+  "barcode_status": "no_photo",
+  "photo": null,
+  "source_notes": "Walmart delivery order 2000159-23432250 (Dec 13, 2026, Unity ME). Product id from Walmart listing; UPC not resolved. 40% juice, sparkling. Nutrition not yet captured.",
+  "serving_size": null,
+  "nutrition_per_serving": null
+}

@@ -31,12 +31,18 @@
       "orderId": "2000154-02677512",
       "date": "2026-10-01",
       "walmartItemId": "793362204"
+    },
+    {
+      "orderId": "2000159-23432250",
+      "date": "2026-12-13",
+      "walmartItemId": "793362204",
+      "qty": 1
     }
   ],
   "barcode": null,
   "barcode_status": "no_photo",
   "photo": null,
-  "source_notes": "Walmart product_id 793362204; UPC not confidently resolved.",
+  "source_notes": "Walmart product_id 793362204; UPC not confidently resolved. UPC 042222812429 per AisleGopher listing for Walmart SKU 793362204 (not from a package photo).",
   "serving_size": "1 frank (56 g)",
   "nutrition_per_serving": {
     "calories": 110,
