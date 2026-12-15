@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-15",
+  "timezone": "America/New_York",
+  "goal_kcal": 1500,
+  "entries": [
+    {
+      "catalog_id": "id-black-coffee",
+      "catalog_path": "catalog/items/id-black-coffee/",
+      "name": "Black coffee (no milk, no sugar)",
+      "amount_eaten": "1 cup (8 fl oz)",
+      "servings_eaten": 1,
+      "meal": "breakfast",
+      "location": "other",
+      "location_note": "Joe's house",
+      "logged": {
+        "calories": 2,
+        "protein_g": 0.3,
+        "carbs_g": 0,
+        "fat_g": 0
+      },
+      "source": "usda_estimate",
+      "notes": "1 cup (8 fl oz) brewed black coffee, no milk or sugar, about 2 kcal (USDA). Reused id-black-coffee. Breakfast time not stated. Reported by Mitch on 2026-12-15.",
+      "time": "08:00",
+      "timestamp": "2026-12-15T08:00:00-05:00"
+    },
+    {
+      "catalog_id": "id-skipped-lunch",
+      "catalog_path": "catalog/items/id-skipped-lunch/",
+      "name": "Skipped lunch",
+      "amount_eaten": "skipped meal",
+      "meal": "lunch",
+      "location": "nowhere",
+      "location_note": "Meal skipped",
+      "logged": {
+        "calories": 0,
+        "protein_g": 0,
+        "carbs_g": 0,
+        "fat_g": 0
+      },
+      "source": "user",
+      "notes": "Lunch skipped for fasting, 0 kcal. Dinner was not reported and is not marked skipped. Reported by Mitch on 2026-12-15.",
+      "time": "12:00",
+      "timestamp": "2026-12-15T12:00:00-05:00"
+    }
+  ],
+  "totals": {
+    "calories": 2,
+    "protein_g": 0.3,
+    "carbs_g": 0,
+    "fat_g": 0,
+    "remaining_kcal": 1498,
+    "percent_goal_remaining": 99.9,
+    "percent_goal_used": 0.1
+  }
+}

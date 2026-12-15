@@ -8,4 +8,4 @@ Private daily food diary.
 
 ## Latest day
 
-See [days/2026-12-14/](days/2026-12-14/).
+See [days/2026-12-15/](days/2026-12-15/).
