@@ -37,18 +37,38 @@
         "fat_g": 70
       },
       "source": "estimate",
-      "notes": "2 servings at 495 kcal each. One serving assumes a Fritos Original 1 oz bag (label 160 kcal; Doritos Nacho Cheese 1 oz is 150 kcal and was not used) plus ~2 oz cooked 80/20 beef (~150 kcal), 1/4 cup shredded cheddar (~110 kcal), lettuce (~5), salsa (~10), and 2 tbsp sour cream (~60). Lunch at work about 12:30. Dinner was not reported and is not marked skipped. Reported by Mitch on 2026-12-14.",
+      "notes": "2 servings at 495 kcal each. One serving assumes a Fritos Original 1 oz bag (label 160 kcal; Doritos Nacho Cheese 1 oz is 150 kcal and was not used) plus ~2 oz cooked 80/20 beef (~150 kcal), 1/4 cup shredded cheddar (~110 kcal), lettuce (~5), salsa (~10), and 2 tbsp sour cream (~60). Lunch at work about 12:30. Reported by Mitch on 2026-12-14.",
       "time": "12:30",
       "timestamp": "2026-12-14T12:30:00-05:00"
+    },
+    {
+      "catalog_id": "id-chinese-fish-chicken-plate",
+      "catalog_path": "catalog/items/id-chinese-fish-chicken-plate/",
+      "name": "Chinese buffet plate (sauced chicken and fried fish)",
+      "amount_eaten": "2 plates",
+      "servings_eaten": 2,
+      "meal": "dinner",
+      "location": "other",
+      "location_note": "Chinese restaurant/buffet",
+      "logged": {
+        "calories": 1358,
+        "protein_g": 68.2,
+        "carbs_g": 108.4,
+        "fat_g": 72.2
+      },
+      "source": "estimate",
+      "notes": "2 plates at 679 kcal each. Each plate is about 1 cup General Tso-style chicken (USDA 1 cup / 146 g = 431 kcal, 18.8 g protein, 35.0 g carbs, 23.9 g fat) plus about 4 oz battered fried fish (USDA restaurant fillet 219 kcal/100 g, scaled to 4 oz = 248 kcal, 15.3 g protein, 19.2 g carbs, 12.2 g fat). No rice or vegetable sides. Mitch: 'Two plates of Chinese fish and chicken'. Dinner about 18:45. Reported by Mitch on 2026-12-14.",
+      "time": "18:45",
+      "timestamp": "2026-12-14T18:45:00-05:00"
     }
   ],
   "totals": {
-    "calories": 990,
-    "protein_g": 50,
-    "carbs_g": 42,
-    "fat_g": 70,
-    "remaining_kcal": 510,
-    "percent_goal_remaining": 34.0,
-    "percent_goal_used": 66.0
+    "calories": 2348,
+    "protein_g": 118.2,
+    "carbs_g": 150.4,
+    "fat_g": 142.2,
+    "remaining_kcal": -848,
+    "percent_goal_remaining": -56.5,
+    "percent_goal_used": 156.5
   }
 }

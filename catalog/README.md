@@ -1,6 +1,6 @@
 # Food catalog
 
-**190 products** · machine index: [index.json](index.json)
+**191 products** · machine index: [index.json](index.json)
 
 | Product | Brand | Barcode | kcal/serving | Photo |
 |---------|-------|---------|--------------|-------|
@@ -84,6 +84,7 @@
 | [Cherry ice cream](items/id-cherry-ice-cream-scoop/) | — | — | 170 | — |
 | [Chicken soft taco (lettuce & tomato)](items/id-chicken-soft-taco-lettuce-tomato/) | — | — | 170 | — |
 | [Chili with cheese (half bowl)](items/id-chili-with-cheese-half-bowl/) | — | — | 250 | — |
+| [Chinese buffet plate (sauced chicken and fried fish)](items/id-chinese-fish-chicken-plate/) | — | — | 679 | — |
 | [Chobani Low-Fat Vanilla Greek Yogurt Mixed Berry On The Bottom, Hero Batch 5.3oz 4PK](items/id-chobani-low-fat-vanilla-greek-yogurt-mixed-berry-o/) | Chobani | — | 140 | — |
 | [Chobani Non-Fat Greek Yogurt Key Lime, 4-Pack Cups](items/id-chobani-nonfat-greek-key-lime/) | Chobani | — | 120 | — |
 | [Chocolate chip cookie (medium)](items/id-chocolate-chip-cookie-medium/) | — | — | 49 | — |

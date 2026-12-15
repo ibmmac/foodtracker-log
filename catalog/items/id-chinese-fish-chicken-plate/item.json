@@ -1,0 +1,19 @@
+{
+  "catalog_id": "id-chinese-fish-chicken-plate",
+  "id": "chinese-fish-chicken-plate",
+  "name": "Chinese buffet plate (sauced chicken and fried fish)",
+  "brand": null,
+  "barcode": null,
+  "barcode_status": "no_photo",
+  "serving_size": "1 plate: about 1 cup sauced chicken plus about 4 oz fried fish",
+  "nutrition_per_serving": {
+    "calories": 679,
+    "protein_g": 34.1,
+    "total_carbohydrate_g": 54.2,
+    "total_fat_g": 36.1,
+    "notes": "Estimate for one plate with no rice and no vegetable sides. Chicken: USDA General Tso's chicken, 1 cup (146 g) = 431 kcal, 18.8 g protein, 35.0 g carbs, 23.9 g fat (FNDDS; about 295 kcal/100 g). Sweet-and-sour chicken's USDA cup is heavier (252 g, 630 kcal) and was not used. Fish: USDA restaurant family-style battered or breaded fried fish fillet, 219 kcal/100 g, scaled to 4 oz (113 g) = 248 kcal, 15.3 g protein, 19.2 g carbs, 12.2 g fat."
+  },
+  "photo": null,
+  "photo_credit": null,
+  "notes": "One Chinese-American buffet or restaurant plate of sauced battered chicken and fried or sauced fish. No rice or sides. Estimate from USDA references, not a chain menu for this restaurant."
+}

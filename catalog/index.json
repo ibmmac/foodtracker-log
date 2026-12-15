@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-14",
-  "count": 190,
+  "count": 191,
   "products": [
     {
       "catalog_id": "013562000043",
@@ -721,6 +721,15 @@
       "kcal_per_serving": 250,
       "photo": null,
       "path": "items/id-chili-with-cheese-half-bowl/"
+    },
+    {
+      "catalog_id": "id-chinese-fish-chicken-plate",
+      "name": "Chinese buffet plate (sauced chicken and fried fish)",
+      "brand": null,
+      "barcode": null,
+      "kcal_per_serving": 679,
+      "photo": null,
+      "path": "items/id-chinese-fish-chicken-plate/"
     },
     {
       "catalog_id": "id-chobani-low-fat-vanilla-greek-yogurt-mixed-berry-o",
