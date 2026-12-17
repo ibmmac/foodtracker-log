@@ -1,0 +1,20 @@
+{
+  "catalog_id": "id-ground-beef-taco",
+  "id": "ground-beef-taco",
+  "name": "Ground beef taco (cheese and lettuce, hard shell)",
+  "brand": null,
+  "barcode": null,
+  "barcode_status": "no_photo",
+  "serving_size": "1 taco (69 g)",
+  "nutrition_per_serving": {
+    "calories": 156,
+    "protein_g": 6.1,
+    "total_carbohydrate_g": 13.7,
+    "total_fat_g": 8.8,
+    "notes": "USDA SR Legacy FDC 170689, Fast foods, taco with beef, cheese and lettuce, hard shell. 226 kcal per 100 g; one taco in that record weighs 69 g and is 156 kcal. Salsa is not in this USDA record."
+  },
+  "nutrition_source": "USDA SR Legacy FDC 170689, Fast foods, taco with beef, cheese and lettuce, hard shell",
+  "photo": null,
+  "photo_credit": null,
+  "notes": "Standard fast-food ground beef taco with cheese and lettuce in a hard shell. USDA lists 226 kcal per 100 g and 156 kcal per taco (69 g)."
+}

@@ -1,0 +1,19 @@
+{
+  "catalog_id": "id-shepherds-pie",
+  "id": "shepherds-pie",
+  "name": "Shepherd's pie",
+  "brand": null,
+  "barcode": null,
+  "barcode_status": "no_photo",
+  "serving_size": "1 large slice (about 1.5 cups)",
+  "nutrition_per_serving": {
+    "calories": 450,
+    "protein_g": 25,
+    "total_carbohydrate_g": 35,
+    "total_fat_g": 22,
+    "notes": "Estimate only, not a verified label. One large slice, about 1.5 cups, ~450 kcal. Macros are an approximate split (25 g protein, 35 g carbs, 22 g fat)."
+  },
+  "photo": null,
+  "photo_credit": null,
+  "notes": "Estimate only, not a verified label. One large slice of shepherd's pie, about 1.5 cups, ~450 kcal."
+}
