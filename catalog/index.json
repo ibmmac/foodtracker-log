@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14",
-  "count": 191,
+  "updated": "2026-12-17",
+  "count": 192,
   "products": [
     {
       "catalog_id": "013562000043",
@@ -1189,6 +1189,15 @@
       "kcal_per_serving": 380,
       "photo": null,
       "path": "items/id-grilled-cheese-flatbread/"
+    },
+    {
+      "catalog_id": "id-ground-beef-taco",
+      "name": "Ground beef taco (cheese and lettuce, hard shell)",
+      "brand": null,
+      "barcode": null,
+      "kcal_per_serving": 156,
+      "photo": null,
+      "path": "items/id-ground-beef-taco/"
     },
     {
       "catalog_id": "id-happy-china-fish-chicken-veg",

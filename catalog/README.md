@@ -1,6 +1,6 @@
 # Food catalog
 
-**191 products** · machine index: [index.json](index.json)
+**192 products** · machine index: [index.json](index.json)
 
 | Product | Brand | Barcode | kcal/serving | Photo |
 |---------|-------|---------|--------------|-------|
@@ -136,6 +136,7 @@
 | [Great Value Unsweetened Applesauce, 50 oz](items/id-great-value-unsweetened-applesauce-50oz/) | Great Value / Walmart | — | 50 | — |
 | [Green beans side](items/id-green-beans-side/) | — | — | 25 | yes |
 | [Grilled cheese flatbread](items/id-grilled-cheese-flatbread/) | — | — | 380 | — |
+| [Ground beef taco (cheese and lettuce, hard shell)](items/id-ground-beef-taco/) | — | — | 156 | — |
 | [Fish, chicken & Chinese vegetables (buffet plates)](items/id-happy-china-fish-chicken-veg/) | Happy China Buffet | — | 1800 | — |
 | [Hard-boiled egg (large)](items/id-hard-boiled-egg-large/) | — | — | 78 | — |
 | [Homemade personal pan pizza with ground beef](items/id-homemade-beef-personal-pan-pizza/) | — | — | 750 | — |
