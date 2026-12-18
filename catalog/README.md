@@ -1,6 +1,6 @@
 # Food catalog
 
-**186 products** · machine index: [index.json](index.json)
+**190 products** · machine index: [index.json](index.json)
 
 | Product | Brand | Barcode | kcal/serving | Photo |
 |---------|-------|---------|--------------|-------|
@@ -33,6 +33,9 @@
 | [Galbani Reduced Fat Cheese Sticks](items/074030656209/) | Galbani / Lactalis American Group | 074030656209 | 60 | yes |
 | [Breyers Mint Chocolate Chip Ice Cream Gluten-Free Kosher Dairy Milk, 1.5 Quart](items/077567254245/) | Breyers / Unilever | 077567254245 | 247 | yes |
 | [Canada Dry Caffeine Free Ginger Ale Soda Pop, 16.9 fl oz, 6 Pack Bottles](items/078000001174/) | Canada Dry / Keurig Dr Pepper | 078000001174 | 180 | yes |
+| [A&W Root Beer Soda Pop, 12 fl oz, 12 Pack Cans](items/078000052169/) | A&W / Keurig Dr Pepper | 078000052169 | — | yes |
+| [Sunkist Orange Soda Pop, 12 fl oz, 12 Pack Cans](items/078000113167/) | Sunkist / Keurig Dr Pepper | 078000113167 | — | yes |
+| [Canada Dry Caffeine Free Ginger Ale Soda Pop, 12 fl oz, 12 Pack Cans](items/078000152166/) | Canada Dry / Keurig Dr Pepper | 078000152166 | — | yes |
 | [Great Value Organic Coconut Flour, 36 oz](items/078742000947/) | Great Value Organic / Walmart | 078742000947 | 60 | yes |
 | [Great Value 100% Pure Pumpkin, 15 oz](items/078742017914/) | Great Value / Walmart | 078742017914 | 45 | yes |
 | [Great Value Low-Moisture Part-Skim Deli Style Sliced Mozzarella Cheese, 8 oz Package, 12 Slices](items/078742065915/) | Great Value / Walmart | 078742065915 | 50 | yes |
@@ -185,6 +188,7 @@
 | [Tyson Fully Cooked Chicken Nuggets](items/id-tyson-chicken-nuggets/) | Tyson | — | 270 | — |
 | [Vanilla chip ice cream (small bowl)](items/id-vanilla-chip-ice-cream-small-bowl/) | — | — | 300 | — |
 | [Water](items/id-water/) | — | — | 0 | — |
+| [Welch's Non-Alcoholic Sparkling Juice Cocktail, White Grape, 25.4 fl oz Bottle](items/id-welchs-sparkling-white-grape-juice-cocktail-25-4-fl-oz/) | Welch's | — | — | — |
 | [Wellsley Farms cheese (type unknown)](items/id-wellsley-farms-cheese/) | Wellsley Farms / BJ's Wholesale Club | — | 110 | — |
 | [Wendy's Chili, Large (no crackers)](items/id-wendys-chili-large/) | Wendy's | — | 320 | — |
 | [Wendy's Chili, Small (no crackers)](items/id-wendys-chili-small/) | Wendy's | — | 230 | — |

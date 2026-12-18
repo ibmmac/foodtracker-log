@@ -1,0 +1,34 @@
+{
+  "catalog_id": "078000113167",
+  "id": "sunkist-orange-soda-pop-12-fl-oz-12-pack-cans",
+  "name": "Sunkist Orange Soda Pop, 12 fl oz, 12 Pack Cans",
+  "brand": "Sunkist / Keurig Dr Pepper",
+  "barcode": "078000113167",
+  "barcode_format": "UPC-A",
+  "barcode_status": null,
+  "walmart_item_id": "17341398",
+  "walmart_url": "https://www.walmart.com/ip/Sunkist-Orange-Soda-Pop-12-fl-oz-12-Pack-Cans/17341398",
+  "product_url": "https://www.walmart.com/ip/Sunkist-Orange-Soda-Pop-12-fl-oz-12-Pack-Cans/17341398",
+  "serving_size": null,
+  "nutrition_per_serving": null,
+  "photo": "catalog/items/078000113167/product.jpg",
+  "photo_credit": {
+    "source": "Walmart product image (as shown in order email)",
+    "retailer": "Walmart",
+    "url": "https://www.walmart.com/ip/Sunkist-Orange-Soda-Pop-12-fl-oz-12-Pack-Cans/17341398",
+    "image_url": "https://i5.walmartimages.com/seo/Sunkist-Orange-Soda-Pop-12-fl-oz-12-Pack-Cans_a5986162-4654-4b1f-b7c4-51568448efeb.3c8b4755019d888aace521829dc05382.jpeg",
+    "license": "Retailer product image; used for personal food log reference"
+  },
+  "source_notes": "Walmart delivery order 2000153-54536104 (ordered and delivered Thu Dec 17, 2026, 363 Lindsey Road, Newburgh ME). Walmart product_id 17341398 from walmart.com listing matching the email image slug; UPC 078000113167 from UPCitemdb listing of the same product name (not from a package photo). Line price not shown in email. Qty 1. Regular (not Zero Sugar) Sunkist Orange. Nutrition not yet captured.",
+  "purchase_refs": [
+    {
+      "orderId": "2000153-54536104",
+      "date": "2026-12-17",
+      "delivered": "2026-12-17T16:18:00-05:00",
+      "messageId": "1a284e6d41a095b0",
+      "walmartItemId": "17341398",
+      "quantity": 1,
+      "line_price": null
+    }
+  ]
+}

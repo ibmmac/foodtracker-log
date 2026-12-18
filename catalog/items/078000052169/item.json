@@ -1,0 +1,34 @@
+{
+  "catalog_id": "078000052169",
+  "id": "a-w-root-beer-soda-pop-12-fl-oz-12-pack-cans",
+  "name": "A&W Root Beer Soda Pop, 12 fl oz, 12 Pack Cans",
+  "brand": "A&W / Keurig Dr Pepper",
+  "barcode": "078000052169",
+  "barcode_format": "UPC-A",
+  "barcode_status": null,
+  "walmart_item_id": "16777401",
+  "walmart_url": "https://www.walmart.com/ip/A-W-Root-Beer-Soda-Pop-12-fl-oz-12-Pack-Cans/16777401",
+  "product_url": "https://www.walmart.com/ip/A-W-Root-Beer-Soda-Pop-12-fl-oz-12-Pack-Cans/16777401",
+  "serving_size": null,
+  "nutrition_per_serving": null,
+  "photo": "catalog/items/078000052169/product.jpg",
+  "photo_credit": {
+    "source": "Walmart product image (as shown in order email)",
+    "retailer": "Walmart",
+    "url": "https://www.walmart.com/ip/A-W-Root-Beer-Soda-Pop-12-fl-oz-12-Pack-Cans/16777401",
+    "image_url": "https://i5.walmartimages.com/seo/A-W-Root-Beer-Soda-Pop-12-fl-oz-12-Pack-Cans_71af0de8-3c1c-4e13-b0f9-dfde3252fc6e.cdae72c7835ba79ce1679fbd76c053cd.jpeg",
+    "license": "Retailer product image; used for personal food log reference"
+  },
+  "source_notes": "Walmart delivery order 2000153-54536104 (ordered and delivered Thu Dec 17, 2026, 363 Lindsey Road, Newburgh ME). Walmart product_id 16777401 from walmart.com listing matching the email image slug; UPC 078000052169 from UPCitemdb listing of the same product name (not from a package photo). Line price not shown in email. Qty 1. Nutrition not yet captured.",
+  "purchase_refs": [
+    {
+      "orderId": "2000153-54536104",
+      "date": "2026-12-17",
+      "delivered": "2026-12-17T16:18:00-05:00",
+      "messageId": "1a284e6d41a095b0",
+      "walmartItemId": "16777401",
+      "quantity": 1,
+      "line_price": null
+    }
+  ]
+}
