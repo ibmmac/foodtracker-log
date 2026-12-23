@@ -1,6 +1,6 @@
 # Food catalog
 
-**196 products** · machine index: [index.json](index.json)
+**197 products** · machine index: [index.json](index.json)
 
 | Product | Brand | Barcode | kcal/serving | Photo |
 |---------|-------|---------|--------------|-------|
@@ -94,6 +94,7 @@
 | [Coffee with cream (no sugar)](items/id-coffee-with-cream/) | — | — | 42 | — |
 | [Coffee with milk (no sugar)](items/id-coffee-with-milk/) | — | — | 45 | — |
 | [Cottage cheese (1/2 cup side)](items/id-cottage-cheese-half-cup/) | — | — | 110 | — |
+| [Cream of wheat (cooked with water)](items/id-cream-of-wheat/) | — | — | 126 | — |
 | [Creamy coleslaw side](items/id-creamy-coleslaw-side/) | — | — | 110 | yes |
 | [Deli turkey slice](items/id-deli-turkey-slice/) | — | — | 30 | — |
 | [Dinner roll (plain)](items/id-dinner-roll-plain/) | — | — | 85 | — |

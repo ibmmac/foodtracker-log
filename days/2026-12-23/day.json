@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-23",
+  "timezone": "America/New_York",
+  "goal_kcal": 1500,
+  "entries": [
+    {
+      "catalog_id": "id-cream-of-wheat",
+      "catalog_path": "catalog/items/id-cream-of-wheat/",
+      "name": "Cream of wheat (cooked with water)",
+      "amount_eaten": "1 bowl (about 1 cup cooked)",
+      "servings_eaten": 1,
+      "meal": "breakfast",
+      "location": "other",
+      "location_note": "Florida vacation",
+      "logged": {
+        "calories": 126,
+        "protein_g": 3.6,
+        "carbs_g": 26.4,
+        "fat_g": 0.5
+      },
+      "source": "usda_estimate",
+      "notes": "One standard cooked serving, about 1 cup, prepared with water, plain, no added sugar or butter. USDA SR Legacy FDC 171657: about 126 kcal per cup (251 g). Reported by Mitch at 9:37 AM ET on 2026-12-23. Lunch and dinner were not reported and are not marked skipped.",
+      "time": "09:37",
+      "timestamp": "2026-12-23T09:37:00-05:00"
+    },
+    {
+      "catalog_id": "id-black-coffee",
+      "catalog_path": "catalog/items/id-black-coffee/",
+      "name": "Black coffee (no milk, no sugar)",
+      "amount_eaten": "1 cup",
+      "servings_eaten": 1,
+      "meal": "breakfast",
+      "location": "other",
+      "location_note": "Florida vacation",
+      "logged": {
+        "calories": 2,
+        "protein_g": 0.3,
+        "carbs_g": 0,
+        "fat_g": 0
+      },
+      "source": "usda_estimate",
+      "notes": "Coffee assumed black, no milk or sugar. Reused id-black-coffee, 2 kcal. Reported by Mitch at 9:37 AM ET on 2026-12-23.",
+      "time": "09:37",
+      "timestamp": "2026-12-23T09:37:00-05:00"
+    }
+  ],
+  "totals": {
+    "calories": 128,
+    "protein_g": 3.9,
+    "carbs_g": 26.4,
+    "fat_g": 0.5,
+    "remaining_kcal": 1372,
+    "percent_goal_remaining": 91.5,
+    "percent_goal_used": 8.5
+  }
+}

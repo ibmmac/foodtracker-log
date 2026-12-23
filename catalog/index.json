@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18",
-  "count": 196,
+  "updated": "2026-12-23",
+  "count": 197,
   "products": [
     {
       "catalog_id": "013562000043",
@@ -811,6 +811,15 @@
       "kcal_per_serving": 110,
       "photo": null,
       "path": "items/id-cottage-cheese-half-cup/"
+    },
+    {
+      "catalog_id": "id-cream-of-wheat",
+      "name": "Cream of wheat (cooked with water)",
+      "brand": null,
+      "barcode": null,
+      "kcal_per_serving": 126,
+      "photo": null,
+      "path": "items/id-cream-of-wheat/"
     },
     {
       "catalog_id": "id-creamy-coleslaw-side",
