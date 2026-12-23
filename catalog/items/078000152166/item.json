@@ -1,0 +1,34 @@
+{
+  "catalog_id": "078000152166",
+  "id": "canada-dry-caffeine-free-ginger-ale-12-fl-oz-12-pack-cans",
+  "name": "Canada Dry Caffeine Free Ginger Ale Soda Pop, 12 fl oz, 12 Pack Cans",
+  "brand": "Canada Dry / Keurig Dr Pepper",
+  "barcode": "078000152166",
+  "barcode_format": "UPC-A",
+  "barcode_status": null,
+  "walmart_item_id": "16940513",
+  "walmart_url": "https://www.walmart.com/ip/Canada-Dry-Ginger-Ale-12-Fl-Oz-12-Count/16940513",
+  "product_url": "https://www.walmart.com/ip/Canada-Dry-Ginger-Ale-12-Fl-Oz-12-Count/16940513",
+  "serving_size": null,
+  "nutrition_per_serving": null,
+  "photo": "catalog/items/078000152166/product.jpg",
+  "photo_credit": {
+    "source": "Walmart product image (as shown in order email)",
+    "retailer": "Walmart",
+    "url": "https://www.walmart.com/ip/Canada-Dry-Ginger-Ale-12-Fl-Oz-12-Count/16940513",
+    "image_url": "https://i5.walmartimages.com/seo/Canada-Dry-Ginger-Ale-12-Fl-Oz-12-Count_fe4040ec-897b-4ae6-a83c-d4224b16f858.d35ed99f370b7cba6ae6e6e7156b6c44.jpeg",
+    "license": "Retailer product image; used for personal food log reference"
+  },
+  "source_notes": "Walmart delivery order 2000153-54536104 (ordered and delivered Thu Dec 17, 2026, 363 Lindsey Road, Newburgh ME). Walmart product_id 16940513 from walmart.com listing matching the email image slug; UPC 078000152166 from UPCitemdb listing of the same product name (not from a package photo). Line price not shown in email. Qty 1. Distinct from catalog 078000001174 (Canada Dry 16.9 fl oz 6-pack bottles). Nutrition not yet captured.",
+  "purchase_refs": [
+    {
+      "orderId": "2000153-54536104",
+      "date": "2026-12-17",
+      "delivered": "2026-12-17T16:18:00-05:00",
+      "messageId": "1a284e6d41a095b0",
+      "walmartItemId": "16940513",
+      "quantity": 1,
+      "line_price": null
+    }
+  ]
+}

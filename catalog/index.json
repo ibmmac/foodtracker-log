@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17",
-  "count": 192,
+  "updated": "2026-12-18",
+  "count": 196,
   "products": [
     {
       "catalog_id": "013562000043",
@@ -262,6 +262,33 @@
       "kcal_per_serving": 180,
       "photo": "product.jpg",
       "path": "items/078000001174/"
+    },
+    {
+      "catalog_id": "078000052169",
+      "name": "A&W Root Beer Soda Pop, 12 fl oz, 12 Pack Cans",
+      "brand": "A&W / Keurig Dr Pepper",
+      "barcode": "078000052169",
+      "kcal_per_serving": null,
+      "photo": "product.jpg",
+      "path": "items/078000052169/"
+    },
+    {
+      "catalog_id": "078000113167",
+      "name": "Sunkist Orange Soda Pop, 12 fl oz, 12 Pack Cans",
+      "brand": "Sunkist / Keurig Dr Pepper",
+      "barcode": "078000113167",
+      "kcal_per_serving": null,
+      "photo": "product.jpg",
+      "path": "items/078000113167/"
+    },
+    {
+      "catalog_id": "078000152166",
+      "name": "Canada Dry Caffeine Free Ginger Ale Soda Pop, 12 fl oz, 12 Pack Cans",
+      "brand": "Canada Dry / Keurig Dr Pepper",
+      "barcode": "078000152166",
+      "kcal_per_serving": null,
+      "photo": "product.jpg",
+      "path": "items/078000152166/"
     },
     {
       "catalog_id": "078742000947",
@@ -1684,6 +1711,15 @@
       "kcal_per_serving": 0,
       "photo": null,
       "path": "items/id-water/"
+    },
+    {
+      "catalog_id": "id-welchs-sparkling-white-grape-juice-cocktail-25-4-fl-oz",
+      "name": "Welch's Non-Alcoholic Sparkling Juice Cocktail, White Grape, 25.4 fl oz Bottle",
+      "brand": "Welch's",
+      "barcode": null,
+      "kcal_per_serving": null,
+      "photo": null,
+      "path": "items/id-welchs-sparkling-white-grape-juice-cocktail-25-4-fl-oz/"
     },
     {
       "catalog_id": "id-wellsley-farms-cheese",
