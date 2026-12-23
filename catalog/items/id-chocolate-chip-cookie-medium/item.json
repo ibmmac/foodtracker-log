@@ -1,0 +1,20 @@
+{
+  "catalog_id": "id-chocolate-chip-cookie-medium",
+  "id": "chocolate-chip-cookie-medium",
+  "name": "Chocolate chip cookie (medium)",
+  "brand": null,
+  "barcode": null,
+  "barcode_status": "no_photo",
+  "serving_size": "1 medium cookie (2-1/4 in dia, ~10 g)",
+  "nutrition_per_serving": {
+    "calories": 49,
+    "protein_g": 0.5,
+    "total_carbohydrate_g": 6.5,
+    "total_fat_g": 2.5,
+    "notes": "USDA estimate for 1 commercially prepared regular higher-fat chocolate chip cookie, medium (2-1/4 in, ~10 g): about 49 kcal. Not a large bakery cookie (USDA big cookie, 3-1/2 to 4 in, ~40 g, is about 197 kcal). No brand or photo."
+  },
+  "nutrition_source": "USDA SR Legacy, Cookies, chocolate chip, commercially prepared, regular, higher fat, enriched (FDC 172716); medium household measure ~10 g",
+  "photo": null,
+  "photo_credit": null,
+  "notes": "USDA estimate for one medium (2-1/4 in, ~10 g) commercially prepared chocolate chip cookie, about 49 kcal. Not the catalog mini-cookie item and not a large bakery cookie."
+}

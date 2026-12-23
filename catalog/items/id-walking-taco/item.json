@@ -1,0 +1,19 @@
+{
+  "catalog_id": "id-walking-taco",
+  "id": "walking-taco",
+  "name": "Walking taco",
+  "brand": null,
+  "barcode": null,
+  "barcode_status": "no_photo",
+  "serving_size": "1 serving (1 oz chip bag plus toppings)",
+  "nutrition_per_serving": {
+    "calories": 495,
+    "protein_g": 25,
+    "total_carbohydrate_g": 21,
+    "total_fat_g": 35,
+    "notes": "One serving assumed as a Fritos Original 1 oz bag plus toppings. Chip brand was not stated; Doritos Nacho Cheese 1 oz is 150 kcal and was not used. Breakdown: Fritos Original 1 oz package label 160 kcal, 2 g protein, 16 g carbs, 10 g fat; seasoned 80/20 ground beef ~2 oz cooked, scaled from USDA ~230 kcal per 3 oz to ~150 kcal, 15 g protein, 0 g carbs, 10 g fat; shredded cheddar 1/4 cup (~1 oz) ~110 kcal, 7 g protein, 1 g carbs, 9 g fat; lettuce ~5 kcal; salsa ~2 tbsp ~10 kcal; sour cream ~2 tbsp ~60 kcal. Toppings other than the chips are estimates."
+  },
+  "photo": null,
+  "photo_credit": null,
+  "notes": "Estimate built from a Fritos Original 1 oz label (160 kcal) plus toppings. No photo or barcode."
+}

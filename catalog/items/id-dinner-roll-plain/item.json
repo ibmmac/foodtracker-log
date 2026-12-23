@@ -1,0 +1,19 @@
+{
+  "catalog_id": "id-dinner-roll-plain",
+  "id": "dinner-roll-plain",
+  "name": "Dinner roll (plain)",
+  "brand": null,
+  "barcode": null,
+  "barcode_status": "no_photo",
+  "serving_size": "1 plain dinner roll",
+  "nutrition_per_serving": {
+    "calories": 85,
+    "protein_g": 2.5,
+    "total_carbohydrate_g": 14,
+    "total_fat_g": 2,
+    "notes": "Estimate only, not a verified label. One plain dinner roll, about 85 kcal. Two rolls are about 170 kcal, 5 g protein, 28 g carbs, 4 g fat. No butter included."
+  },
+  "photo": null,
+  "photo_credit": null,
+  "notes": "Estimate only, not a verified label. One plain dinner roll, about 85 kcal. No butter."
+}

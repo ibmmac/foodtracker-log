@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-17",
+  "timezone": "America/New_York",
+  "goal_kcal": 1500,
+  "entries": [
+    {
+      "catalog_id": "id-skipped-breakfast",
+      "catalog_path": "catalog/items/id-skipped-breakfast/",
+      "name": "Skipped breakfast",
+      "amount_eaten": "skipped meal",
+      "meal": "breakfast",
+      "location": "nowhere",
+      "location_note": "Meal skipped",
+      "logged": {
+        "calories": 0,
+        "protein_g": 0,
+        "carbs_g": 0,
+        "fat_g": 0
+      },
+      "source": "user",
+      "notes": "Breakfast skipped, 0 kcal. Reported by Mitch on 2026-12-17.",
+      "time": "08:00",
+      "timestamp": "2026-12-17T08:00:00-05:00"
+    },
+    {
+      "catalog_id": "id-ground-beef-taco",
+      "catalog_path": "catalog/items/id-ground-beef-taco/",
+      "name": "Ground beef taco (cheese and lettuce, hard shell)",
+      "amount_eaten": "2 tacos",
+      "servings_eaten": 2,
+      "meal": "lunch",
+      "location": "work",
+      "logged": {
+        "calories": 312,
+        "protein_g": 12.2,
+        "carbs_g": 27.4,
+        "fat_g": 17.6
+      },
+      "source": "usda_estimate",
+      "notes": "Mitch said tacos without a count or kind. Logged 2 standard ground-beef hard-shell tacos. USDA SR Legacy FDC 170689 is 226 kcal per 100 g and 156 kcal per taco (69 g): beef, cheese, and lettuce. The chicken soft taco and walking taco items were not used. Salsa is not in this USDA record. Lunch at work about 12:30. Dinner was not reported and is not marked skipped. Reported by Mitch on 2026-12-17.",
+      "time": "12:30",
+      "timestamp": "2026-12-17T12:30:00-05:00"
+    }
+  ],
+  "totals": {
+    "calories": 312,
+    "protein_g": 12.2,
+    "carbs_g": 27.4,
+    "fat_g": 17.6,
+    "remaining_kcal": 1188,
+    "percent_goal_remaining": 79.2,
+    "percent_goal_used": 20.8
+  }
+}

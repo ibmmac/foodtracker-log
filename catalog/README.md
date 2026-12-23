@@ -1,6 +1,6 @@
 # Food catalog
 
-**190 products** · machine index: [index.json](index.json)
+**197 products** · machine index: [index.json](index.json)
 
 | Product | Brand | Barcode | kcal/serving | Photo |
 |---------|-------|---------|--------------|-------|
@@ -87,13 +87,17 @@
 | [Cherry ice cream](items/id-cherry-ice-cream-scoop/) | — | — | 170 | — |
 | [Chicken soft taco (lettuce & tomato)](items/id-chicken-soft-taco-lettuce-tomato/) | — | — | 170 | — |
 | [Chili with cheese (half bowl)](items/id-chili-with-cheese-half-bowl/) | — | — | 250 | — |
+| [Chinese buffet plate (sauced chicken and fried fish)](items/id-chinese-fish-chicken-plate/) | — | — | 679 | — |
 | [Chobani Low-Fat Vanilla Greek Yogurt Mixed Berry On The Bottom, Hero Batch 5.3oz 4PK](items/id-chobani-low-fat-vanilla-greek-yogurt-mixed-berry-o/) | Chobani | — | 140 | — |
 | [Chobani Non-Fat Greek Yogurt Key Lime, 4-Pack Cups](items/id-chobani-nonfat-greek-key-lime/) | Chobani | — | 120 | — |
+| [Chocolate chip cookie (medium)](items/id-chocolate-chip-cookie-medium/) | — | — | 49 | — |
 | [Coffee with cream (no sugar)](items/id-coffee-with-cream/) | — | — | 42 | — |
 | [Coffee with milk (no sugar)](items/id-coffee-with-milk/) | — | — | 45 | — |
 | [Cottage cheese (1/2 cup side)](items/id-cottage-cheese-half-cup/) | — | — | 110 | — |
+| [Cream of wheat (cooked with water)](items/id-cream-of-wheat/) | — | — | 126 | — |
 | [Creamy coleslaw side](items/id-creamy-coleslaw-side/) | — | — | 110 | yes |
 | [Deli turkey slice](items/id-deli-turkey-slice/) | — | — | 30 | — |
+| [Dinner roll (plain)](items/id-dinner-roll-plain/) | — | — | 85 | — |
 | [Duck egg](items/id-duck-egg/) | — | — | 130 | — |
 | [Egg and cheese omelet](items/id-egg-cheese-omelet/) | — | — | 350 | — |
 | [Fasted breakfast](items/id-fasted-breakfast/) | — | — | 0 | — |
@@ -136,6 +140,7 @@
 | [Great Value Unsweetened Applesauce, 50 oz](items/id-great-value-unsweetened-applesauce-50oz/) | Great Value / Walmart | — | 50 | — |
 | [Green beans side](items/id-green-beans-side/) | — | — | 25 | yes |
 | [Grilled cheese flatbread](items/id-grilled-cheese-flatbread/) | — | — | 380 | — |
+| [Ground beef taco (cheese and lettuce, hard shell)](items/id-ground-beef-taco/) | — | — | 156 | — |
 | [Fish, chicken & Chinese vegetables (buffet plates)](items/id-happy-china-fish-chicken-veg/) | Happy China Buffet | — | 1800 | — |
 | [Hard-boiled egg (large)](items/id-hard-boiled-egg-large/) | — | — | 78 | — |
 | [Homemade personal pan pizza with ground beef](items/id-homemade-beef-personal-pan-pizza/) | — | — | 750 | — |
@@ -174,6 +179,7 @@
 | [Sardines in olive oil (can)](items/id-sardines-olive-oil-can/) | — | — | 190 | — |
 | [Sauerkraut](items/id-sauerkraut/) | — | — | 5 | — |
 | [Sauteed onions](items/id-sauteed-onions/) | — | — | 70 | — |
+| [Shepherd's pie](items/id-shepherds-pie/) | — | — | 450 | — |
 | [Skipped breakfast](items/id-skipped-breakfast/) | — | — | 0 | — |
 | [Skipped dinner](items/id-skipped-dinner/) | — | — | 0 | — |
 | [Skipped lunch](items/id-skipped-lunch/) | — | — | 0 | — |
@@ -187,6 +193,7 @@
 | [Twix Caramel King Size (Share Size) 3.02 oz](items/id-twix-king-size/) | Twix / Mars | — | 440 | — |
 | [Tyson Fully Cooked Chicken Nuggets](items/id-tyson-chicken-nuggets/) | Tyson | — | 270 | — |
 | [Vanilla chip ice cream (small bowl)](items/id-vanilla-chip-ice-cream-small-bowl/) | — | — | 300 | — |
+| [Walking taco](items/id-walking-taco/) | — | — | 495 | — |
 | [Water](items/id-water/) | — | — | 0 | — |
 | [Welch's Non-Alcoholic Sparkling Juice Cocktail, White Grape, 25.4 fl oz Bottle](items/id-welchs-sparkling-white-grape-juice-cocktail-25-4-fl-oz/) | Welch's | — | — | — |
 | [Wellsley Farms cheese (type unknown)](items/id-wellsley-farms-cheese/) | Wellsley Farms / BJ's Wholesale Club | — | 110 | — |
